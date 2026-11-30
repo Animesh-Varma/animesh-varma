@@ -8,10 +8,12 @@ Attached is my tracked coding activity over the past 7 days to provide an estima
 <!-- HACKATIME-START -->
 | Project | Time | Share |
 | :--- | :--- | :--- |
-| [altair_suite](https://github.com/animesh-varma/altair_suite) | 12 mins | `████████░░░░░░░░░░`  45.1% |
-| [STATERA](https://github.com/animesh-varma/STATERA) | 11 mins | `███████░░░░░░░░░░░`  40.6% |
-| [WRAITH](https://github.com/animesh-varma/WRAITH) | 4 mins | `███░░░░░░░░░░░░░░░`  14.3% |
-| [Sigil](https://github.com/animesh-varma/Sigil) | < 1 min | `░░░░░░░░░░░░░░░░░░`   0.1% |
+| [Anime](https://github.com/animesh-varma/Anime) | 5 hrs 45 mins | `███████████░░░░░░░`  60.1% |
+| [WRAITH](https://github.com/animesh-varma/WRAITH) | 3 hrs 14 mins | `██████░░░░░░░░░░░░`  33.9% |
+| [altair_suite](https://github.com/animesh-varma/altair_suite) | 12 mins | `░░░░░░░░░░░░░░░░░░`   2.2% |
+| [STATERA](https://github.com/animesh-varma/STATERA) | 11 mins | `░░░░░░░░░░░░░░░░░░`   2.0% |
+| [Atropos](https://github.com/animesh-varma/Atropos) | 6 mins | `░░░░░░░░░░░░░░░░░░`   1.1% |
+| [Sigil](https://github.com/animesh-varma/Sigil) | 4 mins | `░░░░░░░░░░░░░░░░░░`   0.7% |
 
-*Last synced: Nov 30, 00:17 UTC | Next sync: ~Nov 30, 03:15 UTC via [Hackatime](https://hackatime.hackclub.com/@animesh-varma).*
+*Last synced: Nov 30, 13:41 UTC | Next sync: ~Nov 30, 15:15 UTC via [Hackatime](https://hackatime.hackclub.com/@animesh-varma).*
 <!-- HACKATIME-END -->
