@@ -6,10 +6,7 @@ Attached is my tracked coding activity over the past 7 days to provide an estima
 *Note: If a project link returns a 404, the repository is currently private or in active development and has not been publicly released yet.*
 
 <!-- HACKATIME-START -->
-| Project | Time | Share |
-| :--- | :--- | :--- |
-| [Atropos](https://github.com/animesh-varma/Atropos) | 6 mins | `██████████████░░░░`  76.0% |
-| [Sigil](https://github.com/animesh-varma/Sigil) | 1 mins | `████░░░░░░░░░░░░░░`  24.0% |
+*No tracked coding activity recorded for the past 7 days.*
 
-*Last synced: Dec 08, 10:55 UTC | Next sync: ~Dec 08, 12:15 UTC via [Hackatime](https://hackatime.hackclub.com/@animesh-varma).*
+*Last synced: Dec 08, 23:33 UTC | Next sync: ~Dec 09, 00:15 UTC via [Hackatime](https://hackatime.hackclub.com/@animesh-varma).*
 <!-- HACKATIME-END -->
