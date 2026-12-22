@@ -6,10 +6,7 @@ Attached is my tracked coding activity over the past 7 days to provide an estima
 *Note: If a project link returns a 404, the repository is currently private or in active development and has not been publicly released yet.*
 
 <!-- HACKATIME-START -->
-| Project | Time | Share |
-| :--- | :--- | :--- |
-| [Graeae](https://github.com/animesh-varma/Graeae) | 4 mins | `██████████████████`  98.5% |
-| [Atropos](https://github.com/animesh-varma/Atropos) | < 1 min | `░░░░░░░░░░░░░░░░░░`   1.5% |
+*No tracked coding activity recorded for the past 7 days.*
 
-*Last synced: Dec 22, 10:14 UTC | Next sync: ~Dec 22, 12:15 UTC via [Hackatime](https://hackatime.hackclub.com/@animesh-varma).*
+*Last synced: Dec 22, 19:20 UTC | Next sync: ~Dec 22, 21:15 UTC via [Hackatime](https://hackatime.hackclub.com/@animesh-varma).*
 <!-- HACKATIME-END -->
